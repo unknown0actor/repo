@@ -378,6 +378,20 @@ Size: 4933852
 SHA256: b6a5a5355506f574af6745c2997ebfe8cc337c8381e1298954c0bb3ef27004a5
 Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
 
+Package: com.huami.WCPulse
+Name: WCPulse
+Version: 1.7-8
+Description: WCPulse
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Filename: debs/com.huami.wcpulse_1.7-8_iphoneos-arm64e.deb
+Size: 4925680
+SHA256: c19c58bc7b6766c5b27bd2f4e372842dfff4d143ee39d2ad89924236c32ea1b4
+Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
+
 Package: com.iosdump.jumpselect
 Name: JumpSelect
 Depends: mobilesubstrate, preferenceloader

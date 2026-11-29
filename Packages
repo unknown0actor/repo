@@ -392,6 +392,22 @@ Size: 4925680
 SHA256: c19c58bc7b6766c5b27bd2f4e372842dfff4d143ee39d2ad89924236c32ea1b4
 Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
 
+Package: com.huami.xhsnative
+Name: XHSNative
+Description: 小红书液态玻璃插件。iOS 26 及以上用系统的液态玻璃，更早的系统用仿玻璃。
+Homepage: https://github.com/huami1314/XHSNative
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.8
+Installed-Size: 688
+Filename: debs/com.huami.xhsnative_1.8_iphoneos-arm64e.deb
+Size: 155958
+SHA256: 58aac39688bdad2dd0f731887d529ad883c815d8366e4741dbfd5ec8c84541a5
+Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.xhsnative.html
+
 Package: com.iosdump.jumpselect
 Name: JumpSelect
 Depends: mobilesubstrate, preferenceloader

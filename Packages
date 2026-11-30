@@ -696,6 +696,20 @@ Size: 30714
 SHA256: dc00988ad5e2533bbc538bd6a6c84bb10704fae44acb1c55519bab0bce25abe4
 Depiction: https://unknown0actor.github.io/repo/depictions/com.skypain.ccvpn.html
 
+Package: com.snail.allowlocationonce
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Name: 位置自动允许一次
+Description: 地理位置请求弹窗，自动"允许一次"
+Depends: mobilesubstrate
+Installed-Size: 304
+Section: Rootless
+Author: Snail
+Filename: debs/com.snail.allowlocationonce_1.0.2_iphoneos-arm64e.deb
+Size: 64660
+SHA256: d34628d1f7c16c2f578201023863ef2f377ffa6419f0ce0d014ad8e69d3227e2
+Depiction: https://unknown0actor.github.io/repo/depictions/com.snail.allowlocationonce.html
+
 Package: com.snail.easynotify.rootless
 Version: 1.0.0
 Architecture: iphoneos-arm64e

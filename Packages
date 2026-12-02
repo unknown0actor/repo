@@ -392,6 +392,20 @@ Size: 4925680
 SHA256: c19c58bc7b6766c5b27bd2f4e372842dfff4d143ee39d2ad89924236c32ea1b4
 Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
 
+Package: com.huami.WCPulse
+Name: WCPulse
+Version: 1.7-9
+Description: WCPulse
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Filename: debs/com.huami.wcpulse_1.7-9_iphoneos-arm64e.deb
+Size: 4954920
+SHA256: 208dc73276adb3fbee02a82c2c0c7c9dd378a07d2026b9ba92cc28309cb51a9b
+Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
+
 Package: com.huami.xhsnative
 Name: XHSNative
 Description: 小红书液态玻璃插件。iOS 26 及以上用系统的液态玻璃，更早的系统用仿玻璃。

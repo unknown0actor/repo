@@ -453,6 +453,31 @@ Size: 2601634
 SHA256: 16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75
 Depiction: https://unknown0actor.github.io/repo/depictions/com.iosdump.shellx.html
 
+Package: com.jaysuen.evocenter
+Name: Evo Center
+Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64e设备专用，arm64设备请下载legacy版本。
+ 调节模块尺寸、自定义圆角大小和控制中心背景透明度。
+ 支持iOS16.0-17.4（已确认支持iOS16.7），其他系统版本自行测试。
+ 反馈Bug和建议：在酷安 App 搜索 JAYSuen私信我，或搜索 Evo Center 找到最新帖子评论。
+ 向ccborder16、horizontalsliders、bettercc致敬，感謝其设计与实现带来的启发。
+Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
+Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
+Section: Tweaks
+Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64e
+Homepage: https://eleveny123.github.io/evocenter.html
+Icon: https://eleveny123.github.io/site/events/gta6-2026/evocenter-icon-192.png
+Depiction: https://eleveny123.github.io/evocenter.html
+SileoDepiction: https://eleveny123.github.io/EvoCenter/native.json?v=4.2.0-beta.1&r=beta42-20261117
+Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
+Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
+Architecture: iphoneos-arm64e
+Version: 4.2.0-beta.1
+Installed-Size: 13140
+Filename: debs/com.jaysuen.evocenter_4.2.0-beta.1_iphoneos-arm64e.deb
+Size: 929972
+SHA256: 12d6ffb9208df04ab1a4610e165b527abbf4c3b02c01b3bf217efb37e324ab51
+Depiction: https://unknown0actor.github.io/repo/depictions/com.jaysuen.evocenter.html
+
 Package: com.lclrc.hammerits
 Name: Hammer It 翻译
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)

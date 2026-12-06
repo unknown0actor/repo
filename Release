@@ -7,8 +7,8 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Static jailbreak deb repository, compatible with Cydia, Sileo and Zebra
 MD5Sum:
- b94b719ee37c415a966530cf31e5f26a 40016 Packages
- ca6c6eecf9069fd822cec31c894123d4 11883 Packages.gz
+ 9feb31ee7bf2fbb2328dff8c955a9490 41035 Packages
+ 34490a2098588efd48ccba36c09f6c4a 12146 Packages.gz
  1a3c351df7f13f6605da0ce2c0d9b7c9 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  a4b935130c00bcb1cdf1157ec8ee4277 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  10ecfd412cf9df7f3d643bc574f4a3f2 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -21,6 +21,7 @@ MD5Sum:
  cba48e5bea1e58f68bdb28b3b73e4c23 1771730 debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
  009ac62354e087b0e47e6d901c2a670d 3404 debs/com.brend0n.nopassafterrespringsafe_0.0.3_iphoneos-arm64e.deb
  f6787bc6aa10b5f064289a386a4895a4 6254 debs/com.chr1s.newtab_1.1_iphoneos-arm64e.deb
+ 87e2bd1f9d21c4295a43fe159b6d8401 68616 debs/com.crctdd.compass-hook_0.0.1_iphoneos-arm64e.deb
  6f6a337ba2b043aa4bf58ce471438506 17000 debs/com.crctdd.filzarename_0.0.1_iphoneos-arm64e.deb
  09b25ba43b37abfda624a92e175eac05 6280 debs/com.cydiageek.morelinesnotifications_1.0.6_iphoneos-arm64e.deb
  9a43d27be11b42735759a1665e516545 30542 debs/com.dao.appsyncunified_116.0_iphoneos-arm64e.deb
@@ -34,6 +35,7 @@ MD5Sum:
  dd58266e16bce92349cfad3937780732 4933852 debs/com.huami.wcpulse_1.7-7_iphoneos-arm64e.deb
  9dd0d7375eb10024c84a597c4c853bfd 4925680 debs/com.huami.wcpulse_1.7-8_iphoneos-arm64e.deb
  ee5ad355a70b7f939f723a4684b4707b 4954920 debs/com.huami.wcpulse_1.7-9_iphoneos-arm64e.deb
+ 6b30b790ce9121ea719c22cbe8fd13e5 3313374 debs/com.huami.wcpulse_1.8-1_iphoneos-arm64e.deb
  7b0bfad852468b33e6228356e08c733d 155958 debs/com.huami.xhsnative_1.8_iphoneos-arm64e.deb
  2117af6795e6a197fa4958c0bf9d1bf0 98830 debs/com.iosdump.jumpselect_1.3_iphoneos-arm64e.deb
  875d7936255d0996660a65e605aa1d06 2601634 debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
@@ -70,8 +72,8 @@ MD5Sum:
  65d8e61f91920b54267daf7f7dd4c750 4103636 debs/xhs.x_2.1.5_iphoneos-arm64e.deb
  b1ff12fd8bcc3ee8a3b7c86cfbcb891c 9846 debs/xyz.cypwn.camscanner_0.0.1_iphoneos-arm64e.deb
 SHA256:
- a0895a3b4df761312ed4fbc22e4854174185c36d0ea7139b220359ae3c518996 40016 Packages
- c405734df241f4012cc1434001e69848d043910501f98feac9756ef9dcccbfbe 11883 Packages.gz
+ 23539a56ef44c93fcf633fb5d1984de2f1e444b525c5ae68f6fc8bc7a2f259b3 41035 Packages
+ 29d2c676ec957571722afac37395bb42f358104d9ce4990f6fd98a8f3147cafe 12146 Packages.gz
  3f5b5a4e38553a43920f5609f99a3b9427b0dfc3cf07dd5b8248d1bd7f08fc7f 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  5863edbef481c62c705dbcd337dd05d6b48cd393b6d2ce9e89966acc123aa306 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  0b7d5c67b6ea9c97cdb34418c21ce47e312ad166465d33fbb5332aaa892d3dfa 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -84,6 +86,7 @@ SHA256:
  7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4 1771730 debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
  b1d05b4dda007a15ecfcd2880c88feaff8dd5957e18e559132b094174a3e5083 3404 debs/com.brend0n.nopassafterrespringsafe_0.0.3_iphoneos-arm64e.deb
  0f0c1cba1a0bb6a737798cea4d15e3b7eaa167942b7672881da963eeafe631aa 6254 debs/com.chr1s.newtab_1.1_iphoneos-arm64e.deb
+ a052e99e4a53b373f2ae4f77da8d212bea99f96b399c51fc5cd4f193cb0ffc53 68616 debs/com.crctdd.compass-hook_0.0.1_iphoneos-arm64e.deb
  bc41f7acdae11db2ea806950267dfaa0e506214aa3732924dc6a20d12bae0a63 17000 debs/com.crctdd.filzarename_0.0.1_iphoneos-arm64e.deb
  23f72798fe80486c800c874c50adced1ab33d642a146b1a196ce7997a5e5ca9a 6280 debs/com.cydiageek.morelinesnotifications_1.0.6_iphoneos-arm64e.deb
  f0148bba5280576b49e5b79ec2d6cc2cc8cb679564ef92136b737ca00a5d4a2d 30542 debs/com.dao.appsyncunified_116.0_iphoneos-arm64e.deb
@@ -97,6 +100,7 @@ SHA256:
  b6a5a5355506f574af6745c2997ebfe8cc337c8381e1298954c0bb3ef27004a5 4933852 debs/com.huami.wcpulse_1.7-7_iphoneos-arm64e.deb
  c19c58bc7b6766c5b27bd2f4e372842dfff4d143ee39d2ad89924236c32ea1b4 4925680 debs/com.huami.wcpulse_1.7-8_iphoneos-arm64e.deb
  208dc73276adb3fbee02a82c2c0c7c9dd378a07d2026b9ba92cc28309cb51a9b 4954920 debs/com.huami.wcpulse_1.7-9_iphoneos-arm64e.deb
+ 197044b28f232fd1ddf5e3b4968ea205133913032e96c54103009f63a43ed516 3313374 debs/com.huami.wcpulse_1.8-1_iphoneos-arm64e.deb
  58aac39688bdad2dd0f731887d529ad883c815d8366e4741dbfd5ec8c84541a5 155958 debs/com.huami.xhsnative_1.8_iphoneos-arm64e.deb
  344ac4587d90e291916a42ca0eaf54e63ef724e46c4c7882235d3c6d7a4c5758 98830 debs/com.iosdump.jumpselect_1.3_iphoneos-arm64e.deb
  16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75 2601634 debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb

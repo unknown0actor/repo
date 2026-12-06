@@ -197,6 +197,21 @@ Size: 6254
 SHA256: 0f0c1cba1a0bb6a737798cea4d15e3b7eaa167942b7672881da963eeafe631aa
 Depiction: https://unknown0actor.github.io/repo/depictions/com.chr1s.newtab.html
 
+Package: com.crctdd.compass-hook
+Name: compass-hook
+Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 296
+Filename: debs/com.crctdd.compass-hook_0.0.1_iphoneos-arm64e.deb
+Size: 68616
+SHA256: a052e99e4a53b373f2ae4f77da8d212bea99f96b399c51fc5cd4f193cb0ffc53
+Depiction: https://unknown0actor.github.io/repo/depictions/com.crctdd.compass-hook.html
+
 Package: com.crctdd.filzarename
 Name: Filza Rename
 Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
@@ -404,6 +419,20 @@ Architecture: iphoneos-arm64e
 Filename: debs/com.huami.wcpulse_1.7-9_iphoneos-arm64e.deb
 Size: 4954920
 SHA256: 208dc73276adb3fbee02a82c2c0c7c9dd378a07d2026b9ba92cc28309cb51a9b
+Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
+
+Package: com.huami.WCPulse
+Name: WCPulse
+Version: 1.8-1
+Description: WCPulse
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Filename: debs/com.huami.wcpulse_1.8-1_iphoneos-arm64e.deb
+Size: 3313374
+SHA256: 197044b28f232fd1ddf5e3b4968ea205133913032e96c54103009f63a43ed516
 Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.WCPulse.html
 
 Package: com.huami.xhsnative

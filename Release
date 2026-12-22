@@ -7,8 +7,8 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Static jailbreak deb repository, compatible with Cydia, Sileo and Zebra
 MD5Sum:
- 9dd2d02683dee5f0be48f40c4ee70b78 41458 Packages
- a01d9ab2b99ae4fe1a61de7f0da316e0 12201 Packages.gz
+ 3c520c87d957a0693b8ab5146442f782 41971 Packages
+ 5a797fadab676dcc346c2a2480c19be0 12330 Packages.gz
  1a3c351df7f13f6605da0ce2c0d9b7c9 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  a4b935130c00bcb1cdf1157ec8ee4277 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  10ecfd412cf9df7f3d643bc574f4a3f2 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -65,6 +65,7 @@ MD5Sum:
  dd422d2b75200157265174c95be32f15 6212 debs/com.unknown.noshortcutisland_0.3.3_iphoneos-arm64e.deb
  095cb29fe720aa21873c95100721c7a3 20922 debs/com.unknown.notesreadonly_1.0.8_iphoneos-arm64e.deb
  42cb607204bc4f9f5f87ba2d5ebe2f68 10582 debs/com.unknown.sileotranslate_1.0.0_iphoneos-arm64e.deb
+ c4a6de497f880ceb5d5f18efab53cb1b 14392 debs/com.unknown.wpspro_0.0.16_iphoneos-arm64e.deb
  d5a9e965ea301fb05faaac218e9e2e9b 10000 debs/com.xiaoming.calculator.ccmodule_1.0.5_iphoneos-arm64e.deb
  77f2f7b678999632dd164c231338020f 4992 debs/com.zkba.hidelocationicon_0.1.0_iphoneos-arm64e.deb
  ae3cceb16c0922ade08fbcff8d13bf90 17980 debs/com.zqbb.limitcharging_1.0.8_iphoneos-arm64e.deb
@@ -73,8 +74,8 @@ MD5Sum:
  65d8e61f91920b54267daf7f7dd4c750 4103636 debs/xhs.x_2.1.5_iphoneos-arm64e.deb
  b1ff12fd8bcc3ee8a3b7c86cfbcb891c 9846 debs/xyz.cypwn.camscanner_0.0.1_iphoneos-arm64e.deb
 SHA256:
- bc120e642dff10b84c16069af63a24ffc6c8717ad7aec2e8fa9a671259f0bf03 41458 Packages
- 77f68f90579023e507e5f15461b8a4114fe273b07012d2ab91e1e5068515bbba 12201 Packages.gz
+ b0c36cfd13e53cc585dd28f9b105bd23ed6dc31c96f09c0e503ccb3c85f73eb1 41971 Packages
+ e7f5f4c45a928b180d2162d8a6db652a175ae5a8e7c62ce9f7a7b5e10d0feae7 12330 Packages.gz
  3f5b5a4e38553a43920f5609f99a3b9427b0dfc3cf07dd5b8248d1bd7f08fc7f 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  5863edbef481c62c705dbcd337dd05d6b48cd393b6d2ce9e89966acc123aa306 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  0b7d5c67b6ea9c97cdb34418c21ce47e312ad166465d33fbb5332aaa892d3dfa 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -131,6 +132,7 @@ SHA256:
  b6ef4a0b52bff5a9731f7cd763fc0c61e7bbbbb8ffa3c076c6abb28f88755875 6212 debs/com.unknown.noshortcutisland_0.3.3_iphoneos-arm64e.deb
  59390f1a72bcb315e3bd0e4639b9a8d7d74460fdb5efa8336e440988152504c1 20922 debs/com.unknown.notesreadonly_1.0.8_iphoneos-arm64e.deb
  8507dfc307391af902370336b3fe5ace22612f7509a9b14f6680ee115d6427c7 10582 debs/com.unknown.sileotranslate_1.0.0_iphoneos-arm64e.deb
+ aac94b28c5597b16637889c062d50fe4397a67e42e8d47aa93e215aed38fee6c 14392 debs/com.unknown.wpspro_0.0.16_iphoneos-arm64e.deb
  5251a51fbdec8a2e15dd840bded3ec92e8cc5451b7bc6b7bffdcbf66fee4f07d 10000 debs/com.xiaoming.calculator.ccmodule_1.0.5_iphoneos-arm64e.deb
  175b5fd39ecabce21accada61a73654a6ee5453c83dc64231f8b30aee0ee5163 4992 debs/com.zkba.hidelocationicon_0.1.0_iphoneos-arm64e.deb
  6356dce48a460622f8cd8f523f0f5085be636894a4b4e38cc8d5f85162aff75f 17980 debs/com.zqbb.limitcharging_1.0.8_iphoneos-arm64e.deb

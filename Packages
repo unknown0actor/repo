@@ -465,6 +465,50 @@ Size: 155958
 SHA256: 58aac39688bdad2dd0f731887d529ad883c815d8366e4741dbfd5ec8c84541a5
 Depiction: https://unknown0actor.github.io/repo/depictions/com.huami.xhsnative.html
 
+Package: com.icraze.appenumfix
+Name: AppEnumFix
+Depends: mobilesubstrate
+Description: Jailbreak tweak to patch CVE-2025-31207, a bug that allows sandboxed applications to enumerate a user's installed apps
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.icraze.appenumfix_1.0_iphoneos-arm64e.deb
+Size: 4778
+SHA256: d29688718244562bbd7e950e0c43257178fbb18d02ea2245860fe011ad87e744
+Depiction: https://unknown0actor.github.io/repo/depictions/com.icraze.appenumfix.html
+
+Package: com.icraze.boringsslcertfix
+Name: BoringSSLCertFix
+Version: 1.2
+Architecture: iphoneos-arm64e
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix (RootHide build)
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 3500
+SHA256: dc590d3c7174ba2dffafccf0ab50bc2359d7c396f6873e113798630d4bb4b74d
+Depiction: https://unknown0actor.github.io/repo/depictions/com.icraze.boringsslcertfix.html
+
+Package: com.icraze.mobilebackupfix
+Name: MobileBackupFix
+Version: 1.0
+Architecture: iphoneos-arm64e
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix (RootHide build)
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 3928
+SHA256: 03113e5671e12ef0a6c273204ee5f7a5ae33e1f355e3ab89d3cd927e973dc112
+Depiction: https://unknown0actor.github.io/repo/depictions/com.icraze.mobilebackupfix.html
+
 Package: com.iosdump.jumpselect
 Name: JumpSelect
 Depends: mobilesubstrate, preferenceloader

@@ -7,8 +7,8 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Static jailbreak deb repository, compatible with Cydia, Sileo and Zebra
 MD5Sum:
- f3a3aa4686d77ec412183ba40a5f2926 43632 Packages
- c4aa882855849b1bc04cf0143c00df1e 12750 Packages.gz
+ 38ec429810260b80ef0ee932545c928d 44151 Packages
+ 9c005ef502e3828ed5929c87b16656b6 12892 Packages.gz
  1a3c351df7f13f6605da0ce2c0d9b7c9 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  a4b935130c00bcb1cdf1157ec8ee4277 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  10ecfd412cf9df7f3d643bc574f4a3f2 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -72,13 +72,14 @@ MD5Sum:
  d5a9e965ea301fb05faaac218e9e2e9b 10000 debs/com.xiaoming.calculator.ccmodule_1.0.5_iphoneos-arm64e.deb
  77f2f7b678999632dd164c231338020f 4992 debs/com.zkba.hidelocationicon_0.1.0_iphoneos-arm64e.deb
  ae3cceb16c0922ade08fbcff8d13bf90 17980 debs/com.zqbb.limitcharging_1.0.8_iphoneos-arm64e.deb
+ c0e673d8ce71e36513b62f0ac2a5399e 3040 debs/im.mjh.mingcalcunlock.roothide_1.0.0_iphoneos-arm64e.deb
  fa10c80c060c16dee1edd87646bf3eef 7996448 debs/netskao.wechatpurifications_2026.04_iphoneos-arm64e.deb
  be7160e85c67c8f3672324c4b95834ab 10759458 debs/xhs.x_2.1.3_iphoneos-arm64e.deb
  65d8e61f91920b54267daf7f7dd4c750 4103636 debs/xhs.x_2.1.5_iphoneos-arm64e.deb
  b1ff12fd8bcc3ee8a3b7c86cfbcb891c 9846 debs/xyz.cypwn.camscanner_0.0.1_iphoneos-arm64e.deb
 SHA256:
- 07870140ac0f2cf6c5f9866dde11c61f33dbf85af59376e89f578212eaeb6d82 43632 Packages
- 1a5a3c6a587b234acf5592122dcc88878fc9a06dc4302066e1f93f697f482e6f 12750 Packages.gz
+ 9c9d6657b2a3f9e30783f15b8ed1a7e9c31ecc013d6cc03d07102bad09066b1b 44151 Packages
+ d951d519c91884282651dd71024a61bc81f26cf69aa5a76819514c5db3e0405f 12892 Packages.gz
  3f5b5a4e38553a43920f5609f99a3b9427b0dfc3cf07dd5b8248d1bd7f08fc7f 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  5863edbef481c62c705dbcd337dd05d6b48cd393b6d2ce9e89966acc123aa306 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  0b7d5c67b6ea9c97cdb34418c21ce47e312ad166465d33fbb5332aaa892d3dfa 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -142,6 +143,7 @@ SHA256:
  5251a51fbdec8a2e15dd840bded3ec92e8cc5451b7bc6b7bffdcbf66fee4f07d 10000 debs/com.xiaoming.calculator.ccmodule_1.0.5_iphoneos-arm64e.deb
  175b5fd39ecabce21accada61a73654a6ee5453c83dc64231f8b30aee0ee5163 4992 debs/com.zkba.hidelocationicon_0.1.0_iphoneos-arm64e.deb
  6356dce48a460622f8cd8f523f0f5085be636894a4b4e38cc8d5f85162aff75f 17980 debs/com.zqbb.limitcharging_1.0.8_iphoneos-arm64e.deb
+ 97dace4c5ae4c924abd86f51ddde5b55ae624106bfb3ab28340abaea9fd3c20d 3040 debs/im.mjh.mingcalcunlock.roothide_1.0.0_iphoneos-arm64e.deb
  942e57d0791a1339fc5159b1cde09599078730e8b1567681c8d66efe3edc1d69 7996448 debs/netskao.wechatpurifications_2026.04_iphoneos-arm64e.deb
  a95b6bc204931a3ae75a513da142baa44f19f3b4ee2d690239e6dda1edd052d2 10759458 debs/xhs.x_2.1.3_iphoneos-arm64e.deb
  af68f6fa51e417a6e733d96a1aa875d33af3167cc011674ac20f84d54cba283e 4103636 debs/xhs.x_2.1.5_iphoneos-arm64e.deb

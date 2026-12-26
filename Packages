@@ -1045,6 +1045,20 @@ Size: 17980
 SHA256: 6356dce48a460622f8cd8f523f0f5085be636894a4b4e38cc8d5f85162aff75f
 Depiction: https://unknown0actor.github.io/repo/depictions/com.zqbb.limitcharging.html
 
+Package: im.mjh.mingcalcunlock.roothide
+Name: 小明计算器永久会员 (Roothide)
+Description: 为小明计算器启用本机永久会员状态。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 136
+Filename: debs/im.mjh.mingcalcunlock.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 3040
+SHA256: 97dace4c5ae4c924abd86f51ddde5b55ae624106bfb3ab28340abaea9fd3c20d
+Depiction: https://unknown0actor.github.io/repo/depictions/im.mjh.mingcalcunlock.roothide.html
+
 Author: Netskao
 Maintainer: BigBoss
 Name: 微信净化 2026.04

@@ -7,8 +7,8 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Static jailbreak deb repository, compatible with Cydia, Sileo and Zebra
 MD5Sum:
- 38ec429810260b80ef0ee932545c928d 44151 Packages
- 9c005ef502e3828ed5929c87b16656b6 12892 Packages.gz
+ c0ec090e5a2ebfba548eef97f2818dd9 44896 Packages
+ 27116bf520ac2f3ed4985ce90e7578e2 12975 Packages.gz
  1a3c351df7f13f6605da0ce2c0d9b7c9 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  a4b935130c00bcb1cdf1157ec8ee4277 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  10ecfd412cf9df7f3d643bc574f4a3f2 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -43,6 +43,7 @@ MD5Sum:
  bc187f2a8847c5f99284207925c8114d 3928 debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
  2117af6795e6a197fa4958c0bf9d1bf0 98830 debs/com.iosdump.jumpselect_1.3_iphoneos-arm64e.deb
  875d7936255d0996660a65e605aa1d06 2601634 debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
+ d15d781cefbdf7005a71085f89065483 3057438 debs/com.iosdump.shellx_12.0_iphoneos-arm64e.deb
  0548b9eaad4964b3b1a954a8036f4a71 929972 debs/com.jaysuen.evocenter_4.2.0-beta.1_iphoneos-arm64e.deb
  daeb14dabefeb181078c31120570b494 2767754 debs/com.lclrc.hammerits_1.7.0_iphoneos-arm64e.deb
  61e194e670f34229b51875af4d1328c6 7972 debs/com.lenglengyu.ghallownetwork_0.0.1_iphoneos-arm64e.deb
@@ -78,8 +79,8 @@ MD5Sum:
  65d8e61f91920b54267daf7f7dd4c750 4103636 debs/xhs.x_2.1.5_iphoneos-arm64e.deb
  b1ff12fd8bcc3ee8a3b7c86cfbcb891c 9846 debs/xyz.cypwn.camscanner_0.0.1_iphoneos-arm64e.deb
 SHA256:
- 9c9d6657b2a3f9e30783f15b8ed1a7e9c31ecc013d6cc03d07102bad09066b1b 44151 Packages
- d951d519c91884282651dd71024a61bc81f26cf69aa5a76819514c5db3e0405f 12892 Packages.gz
+ 90e12822a23ea43e825f0d26de4572cd20c41ae15e647636b8266b37068e3245 44896 Packages
+ 0e3eb32e255ea41298ca6f8351440723bbb47846502017efd0cb0e8ef32542d4 12975 Packages.gz
  3f5b5a4e38553a43920f5609f99a3b9427b0dfc3cf07dd5b8248d1bd7f08fc7f 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  5863edbef481c62c705dbcd337dd05d6b48cd393b6d2ce9e89966acc123aa306 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  0b7d5c67b6ea9c97cdb34418c21ce47e312ad166465d33fbb5332aaa892d3dfa 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -114,6 +115,7 @@ SHA256:
  03113e5671e12ef0a6c273204ee5f7a5ae33e1f355e3ab89d3cd927e973dc112 3928 debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
  344ac4587d90e291916a42ca0eaf54e63ef724e46c4c7882235d3c6d7a4c5758 98830 debs/com.iosdump.jumpselect_1.3_iphoneos-arm64e.deb
  16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75 2601634 debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
+ d00b953b768ec95e2d032721ab8f819fdc87f66b8331126780f4c847911626fb 3057438 debs/com.iosdump.shellx_12.0_iphoneos-arm64e.deb
  12d6ffb9208df04ab1a4610e165b527abbf4c3b02c01b3bf217efb37e324ab51 929972 debs/com.jaysuen.evocenter_4.2.0-beta.1_iphoneos-arm64e.deb
  782584980e658f7227ef22f43b25813cb2f5418f956f07609d3cd0296ca0e260 2767754 debs/com.lclrc.hammerits_1.7.0_iphoneos-arm64e.deb
  34a8f9fc9e3aba8002dc4aae0318546217d480d272bcc2c6b2aee8ed1395b9da 7972 debs/com.lenglengyu.ghallownetwork_0.0.1_iphoneos-arm64e.deb

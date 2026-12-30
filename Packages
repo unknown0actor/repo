@@ -540,6 +540,22 @@ Size: 2601634
 SHA256: 16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75
 Depiction: https://unknown0actor.github.io/repo/depictions/com.iosdump.shellx.html
 
+Package: com.iosdump.shellx
+Name: SHELLX
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Maintainer: iosdump
+Author: iosdump
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 12.0
+Installed-Size: 11756
+Filename: debs/com.iosdump.shellx_12.0_iphoneos-arm64e.deb
+Size: 3057438
+SHA256: d00b953b768ec95e2d032721ab8f819fdc87f66b8331126780f4c847911626fb
+Depiction: https://unknown0actor.github.io/repo/depictions/com.iosdump.shellx.html
+
 Package: com.jaysuen.evocenter
 Name: Evo Center
 Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64e设备专用，arm64设备请下载legacy版本。

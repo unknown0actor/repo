@@ -7,8 +7,8 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Static jailbreak deb repository, compatible with Cydia, Sileo and Zebra
 MD5Sum:
- c0ec090e5a2ebfba548eef97f2818dd9 44896 Packages
- 27116bf520ac2f3ed4985ce90e7578e2 12975 Packages.gz
+ c5dffd52acf9f8c4686ed7aa5260e797 46370 Packages
+ 72a108a31d7f8cf6e80db49caea90ad0 13119 Packages.gz
  1a3c351df7f13f6605da0ce2c0d9b7c9 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  a4b935130c00bcb1cdf1157ec8ee4277 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  10ecfd412cf9df7f3d643bc574f4a3f2 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -50,7 +50,9 @@ MD5Sum:
  eaf6c4cbb386e98ff7db0c7898fae407 131580 debs/com.lenglengyu.passbyccs_1.0.2_iphoneos-arm64e.deb
  9ea5d36a32caa63934315eaa18c42186 20062312 debs/com.mikotohelper.wechat_1.3.6-V10-0_iphoneos-arm64e.deb
  98f9e8edbb12d1762fd0c7bc668c3dfa 814484 debs/com.mlgm.kayoko_5.1.2_iphoneos-arm64e.deb
+ 054b1bec6090b33b387b2c6450b4810b 828440 debs/com.mlgm.kayoko_5.2_iphoneos-arm64e.deb
  d711334ad1f194e13145aaf715be91fa 171396 debs/com.mlgm.prefnest_1.2.3_iphoneos-arm64e.deb
+ 32c9c82ab2321d32e2bac92ae85bee2d 191644 debs/com.mlgm.prefnest_1.3_iphoneos-arm64e.deb
  a0a3e3af45498f5db3a7911658c67955 1124 debs/com.nan.disableupdates_0.1.1_iphoneos-arm64e.deb
  ec75546166a90744f00bd2d9d811b837 4528 debs/com.netskao.disableshuttersound_1.1-2_iphoneos-arm64e.deb
  ab83ef2fd4467ab85bfaf34729053029 535854 debs/com.netskao.dumpdecrypters_1.5-1_iphoneos-arm64e.deb
@@ -79,8 +81,8 @@ MD5Sum:
  65d8e61f91920b54267daf7f7dd4c750 4103636 debs/xhs.x_2.1.5_iphoneos-arm64e.deb
  b1ff12fd8bcc3ee8a3b7c86cfbcb891c 9846 debs/xyz.cypwn.camscanner_0.0.1_iphoneos-arm64e.deb
 SHA256:
- 90e12822a23ea43e825f0d26de4572cd20c41ae15e647636b8266b37068e3245 44896 Packages
- 0e3eb32e255ea41298ca6f8351440723bbb47846502017efd0cb0e8ef32542d4 12975 Packages.gz
+ 20514b6eec46c5388536bfdb32edde7bbbff2d65a0e0292d8f1a4a9e33f8e68a 46370 Packages
+ c83e11e9bfdc8ecba3732f671c09775484abfa3903f457c4c72785b7d1b2213e 13119 Packages.gz
  3f5b5a4e38553a43920f5609f99a3b9427b0dfc3cf07dd5b8248d1bd7f08fc7f 524638 debs/cn.llld.snapshottool_4.4_iphoneos-arm64e.deb
  5863edbef481c62c705dbcd337dd05d6b48cd393b6d2ce9e89966acc123aa306 4753832 debs/cn.zqbb.jailfools_5.2.3_iphoneos-arm64e.deb
  0b7d5c67b6ea9c97cdb34418c21ce47e312ad166465d33fbb5332aaa892d3dfa 254952 debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
@@ -122,7 +124,9 @@ SHA256:
  b90f932df244166eab315ee8d43d1df9cf94fde0c06e47b01e8f8424b5d96ad9 131580 debs/com.lenglengyu.passbyccs_1.0.2_iphoneos-arm64e.deb
  0d805d8a56da139847a26b3580544fc41f791d3446a707326875f73705565a23 20062312 debs/com.mikotohelper.wechat_1.3.6-V10-0_iphoneos-arm64e.deb
  187999be953b45d25fc610e3df8114f51f6d8abb2caa2cb8d2d5fe582f396051 814484 debs/com.mlgm.kayoko_5.1.2_iphoneos-arm64e.deb
+ 7d9606fc84214aa01437570acd26d92c09652f3132ff6d6b92471b453e135f8f 828440 debs/com.mlgm.kayoko_5.2_iphoneos-arm64e.deb
  64777b016faab23e5876ff06b8489a00e684c233a0234d9c88108f1687c043bc 171396 debs/com.mlgm.prefnest_1.2.3_iphoneos-arm64e.deb
+ ed91b849b6a58f4d103e2d5a9e4050682456c2f98accb7e7c9fa5d86e3b7f843 191644 debs/com.mlgm.prefnest_1.3_iphoneos-arm64e.deb
  6e25acd15098c1aab8263d105766782b0d6da11817115cca0035c06e609a29a0 1124 debs/com.nan.disableupdates_0.1.1_iphoneos-arm64e.deb
  f04d864169a126f895f74a7849ad4ec8b57ddc8ce566646d0cc6bf4a00e55180 4528 debs/com.netskao.disableshuttersound_1.1-2_iphoneos-arm64e.deb
  6eaa1d4a4320a3014b669079d98da35de79f77eb987a52641e6c34b97dd5755e 535854 debs/com.netskao.dumpdecrypters_1.5-1_iphoneos-arm64e.deb
